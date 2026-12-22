@@ -1,0 +1,17 @@
+/* Мебель: светлый камень, орех, дуб */
+:root {
+  --bg: #ebe7e0; --surface: #f4f1ec; --paper: #fbfaf7; --tint: #e5ddd0;
+  --ink: #2a1f17; --muted: #665a4f; --line: #d5ccbf; --line-strong: #94826d;
+  --accent: #7c4a26; --accent-deep: #5f371a; --accent-text: #7c4a26; --on-accent: #fff8ee; --error: #a3261b;
+  --radius: 2px;
+  --head: "Prata", Georgia, serif;
+  --body: "Golos Text", system-ui, sans-serif;
+}
+h1, h2, h3, .price { font-weight: 400; }
+/* заглушки: разные породы и отделки */
+.work-empty { background: repeating-linear-gradient(92deg, #a57a50 0 3px, #b0875c 3px 11px, #9d7148 11px 13px, #b58d63 13px 24px); }
+.work-2 .work-empty { background: linear-gradient(90deg, #d9d3c8 49.7%, #b8b0a3 49.7% 50.3%, #d9d3c8 50.3%); }
+.work-3 .work-empty { background: repeating-linear-gradient(90deg, #5a3d29 0 5px, #66472f 5px 17px, #523624 17px 20px); }
+.work-4 .work-empty { background: linear-gradient(90deg, #8a9083 33%, #6f756a 33% 33.4%, #8a9083 33.4% 66.4%, #6f756a 66.4% 66.8%, #8a9083 66.8%); }
+.work-5 .work-empty { background: repeating-linear-gradient(0deg, #c9a577 0 30px, #8d6b45 30px 32px); }
+.work-6 .work-empty { background: #4a4540; }
